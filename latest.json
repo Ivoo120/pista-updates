@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "shell": 1,
-  "file": "bundles/pista-1.6.0.zip",
-  "size": 267759,
-  "sha256": "d985ca2e23477958c7cd901fc2a48ad1d9cf53afa45a88ba7b9d71299efc1ef5",
-  "notes": "Primera versión con actualizaciones automáticas.",
+  "file": "bundles/pista-1.6.1.zip",
+  "size": 267425,
+  "sha256": "758416fc28a0edd92081ef279ac70a884359e1650c38de21c6f0b27521ac242a",
+  "notes": "Saqué el estado de la barra de arriba.",
   "date": "2026-12-08",
   "installer": ""
 }
